@@ -1,19 +1,20 @@
-package com.platzi.play.persistence;
+package com.platzi.play.persistence.entity;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
-import jakarta.annotation.Generated;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "movies")
 public class MovieEntity {
     @Id
-    @Generated(value = "org.hibernate.id.UUIDGenerator")
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @Column(name = "title", length = 255, nullable = false)
@@ -30,6 +31,8 @@ public class MovieEntity {
 
     @Column(name = "rating", precision = 3, scale = 2)
     private BigDecimal rating;
+
+    
 
     public Long getId() {
         return id;
