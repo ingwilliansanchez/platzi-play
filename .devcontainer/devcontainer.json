@@ -1,0 +1,27 @@
+{
+  "name": "Java 21",
+  "dockerComposeFile": "../compose.yml",
+  "service": "devcontainer",
+  "runServices": ["postgres"],
+  "shutdownAction": "stopCompose",
+  "overrideCommand": false,
+  "workspaceFolder": "/workspaces",
+  "remoteUser": "wsanchez",
+  "updateRemoteUserUID": true,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "dotjoshjohnson.xml",
+        "vmware.vscode-boot-dev-pack",
+        "redhat.java",
+        "vscjava.vscode-spring-initializr",
+        "cweijan.vscode-mysql-client2",
+        "mhutchie.git-graph",
+        "eamodio.gitlens",
+        "github.copilot-chat",
+        "github.vscode-pull-request-github"
+      ]
+    }
+  }
+}
